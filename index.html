@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#090908">
+  <meta name="description" content="小五的个人作品集。拨动墨迹，沿着山谷走过五幕。翻到卷后，还可以试用标注评测与采购核量工具。">
+  <title>墨 · INK｜小五的作品集</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 60 60'%3E%3Crect fill='%23b23a2a' x='2' y='2' width='56' height='56' rx='5'/%3E%3Cpath stroke='%23fff4db' stroke-width='4' fill='none' d='M13 13H47 M28 13L21 47 M14 27H40V47 M10 47H50'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip" href="#works">跳至作品集</a>
+  <main>
+    <section class="scroll" id="scroll" aria-label="墨，五幕互动山水长卷">
+      <div class="stage">
+        <canvas id="ink" aria-hidden="true"></canvas>
+        <header>
+          <a class="brand" href="#scroll" aria-label="小五，回到卷首"><svg width="33" height="35" viewBox="0 0 32 34" aria-hidden="true"><path fill="currentColor" d="M1 2Q3 0 12 1L30 0 32 3 31 31 29 33 1 34 0 20Z"/><path fill="none" stroke="#f8e6cc" stroke-width="2.1" d="M6 7L26 6M15 7L12 27M7 15L22 14V26M5 27L27 26"/></svg>小五<span>作品集</span></a>
+          <nav aria-label="网站导航"><a href="#works">作品</a><a href="#course">课堂</a><a href="#tools">工具</a></nav>
+        </header>
+        <div class="scenes">
+          <div class="scene opening here">
+            <h1>
+              <span class="main-glyph">墨</span>
+              <span class="ink-word" lang="en">INK</span>
+            </h1>
+            <div class="signature"><span>山水长卷</span><i>小五</i></div>
+          </div>
+          <div class="scene mist" aria-hidden="true">
+            <p>贰</p><h2>晕染</h2><span>一滴墨，浮起千重山。</span>
+          </div>
+          <div class="scene peaks" aria-hidden="true">
+            <p>叁</p><h2>观山</h2><span>山随水转，月入眼前。</span>
+          </div>
+          <div class="scene white" aria-hidden="true">
+            <h2>留白处，皆是山水</h2>
+          </div>
+          <div class="scene seal" aria-hidden="true">
+            <div class="seal-art" aria-label="小五之印">
+              <svg viewBox="0 0 120 120" width="100%" height="100%" aria-hidden="true">
+                <defs><filter id="rough"><feTurbulence baseFrequency=".24" numOctaves="3" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="3"/></filter></defs>
+                <g filter="url(#rough)" stroke="currentColor" fill="none" stroke-linejoin="round">
+                  <path d="M6 8L112 6 114 113 7 114Z" stroke-width="6"/>
+                  <path stroke-width="4.5" d="M83 13L84 50Q84 57 73 53M71 23Q72 39 64 48M96 22Q96 41 104 48M65 66L104 65M84 65L78 104M66 81L98 80 98 104M63 104L106 103M32 13L38 22M15 27L52 26Q38 42 15 49Q26 42 35 49Q41 54 53 51M31 65L16 69 16 99 31 95M16 81L31 80M38 106V68L53 67V94L45 95"/>
+                </g>
+              </svg>
+            </div>
+            <p>小五作于屏上</p>
+            <a class="text-link" href="#works">翻到卷后，看看作品 <span>↓</span></a>
+          </div>
+        </div>
+        <div class="hud">
+          <a class="next" href="#act2" aria-label="滚动到下一幕"><span class="arr">↓</span><span class="next-text">向下滚动</span></a>
+          <nav aria-label="长卷章节" class="chapters">
+            <a href="#act1" aria-current="step">落墨</a><a href="#act2">晕染</a><a href="#act3">观山</a><a href="#act4">留白</a><a href="#act5">钤印</a>
+          </nav>
+          <span class="hint">移动鼠标，拨动墨迹</span>
+        </div>
+      </div>
+    </section>
+
+    <div class="paper">
+      <section id="works">
+        <div class="folio"><span>卷后 &nbsp; / &nbsp; 小五的作品集</span><a href="#scroll">再看一次长卷 ↑</a></div>
+        <div class="spread">
+          <h2>我是小五<span>。</span></h2>
+          <p>我在数据标注项目里做过模型评测，也把采购订单的核对步骤写成了 Skill。现在，我把这些工作带进课堂，做成打开浏览器就能试的作品。</p>
+        </div>
+        <div class="list">
+          <article><span>壹</span><h3>墨 · 互动山水</h3><p>把鼠标移动变成一缕墨，把滚动距离变成镜头的行程。你刚才经过的五幕，都由浏览器现场绘制。</p><a href="#act2">看墨成山 ↗</a></article>
+          <article><span>贰</span><h3>车辆识别评测</h3><p>同一款车，拍摄角度一变，模型就可能认错。先找相近车型的参考图，再与实拍图一起比对，最后用人工核准的结果评测。</p><a href="#evaluation">试算准确率 ↓</a></article>
+          <article><span>叁</span><h3>采购订单 Skill</h3><p>把订单数量、验收数量和单价逐项核对。对不上的行先留给人复核，确认之后再交付单据。</p><a href="#purchase">试算数量差异 ↓</a></article>
+        </div>
+      </section>
+
+      <section id="course">
+        <div class="folio"><span>课堂笔记 &nbsp; / &nbsp; 个人网站</span><a href="https://github.com/GYF0311/xiaowu-ink-lab" target="_blank" rel="noopener noreferrer">查看本站源码 ↗</a></div>
+        <div class="spread">
+          <h2>从一滴墨<br>到一幅长卷<span>。</span></h2>
+          <div>
+            <p>做这个页面时，我把需求拆成了三个动作。你可以直接跳回每一幕，看看它们如何在浏览器里发生。</p>
+            <ol class="steps">
+              <li><a href="#act1">拨墨 ↗</a><span>移动鼠标或用手指划过画面，观察墨迹怎样跟着手势变化。</span></li>
+              <li><a href="#act3">入山 ↗</a><span>滚动页面，远近山峰以不同速度移动。往回滚，镜头就沿原路退回。</span></li>
+              <li><a href="#act5">落印 ↗</a><span>画面由深转浅，宣纸上逐字浮出题句。最后，朱印落下，轻轻回弹。</span></li>
+            </ol>
+          </div>
+        </div>
+        <details>
+          <summary>找一个喜欢的作品，用 AI 亲手做一遍</summary>
+          <div class="lesson">
+            <p>在抖音或公众号看到喜欢的效果，先记下最想学的一个动作，再到 GitHub 找原项目。这幅长卷参考了 KirinJin2046 的 <a href="https://github.com/KirinJin2046/ink-scrollytelling.skill" target="_blank" rel="noopener noreferrer">ink-scrollytelling Skill ↗</a>。打开仓库，先看示例和许可，再读 SKILL.md，找出它如何安排五幕节奏。</p>
+            <p>让 AI 先在空目录画出一座山。打开页面，试着把山移远、把雾调淡，每次只改一件事。接着加入滚动和触摸，再用手机看文字是否清楚、画面是否流畅。</p>
+            <p>把自己的经历、工具和可验证的结果放到卷后。只将公开网页文件推送到独立仓库，在 Settings → Pages 选择从 main 分支的根目录发布。部署完成后，用另一台设备打开网址，逐个测试链接。<a href="https://docs.github.com/zh/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site" target="_blank" rel="noopener noreferrer">GitHub Pages 指南 ↗</a></p>
+          </div>
+        </details>
+      </section>
+
+      <section id="tools">
+        <div class="folio"><span>案头 &nbsp; / &nbsp; 课堂小工具</span><span>仅在本机计算</span></div>
+        <div class="spread">
+          <h2>换一组数字<span>。</span></h2>
+          <p>试试这两个工作片段。改动任意一项，结果会立即更新。这里用的都是演示数据。</p>
+        </div>
+        <form id="evaluation" class="tool" autocomplete="off">
+          <div>
+            <h3>标注评测</h3>
+            <p>人工核准一批样本后，按完全一致的条数计算准确率。优先查看有差异的样本，再判断问题出在图片检索还是车型识别。</p>
+          </div>
+          <div class="fields">
+            <label>评测总数<input type="number" name="total" min="1" max="100000000" value="200" required></label>
+            <label>与人工一致<input type="number" name="correct" min="0" max="100000000" value="187" required></label>
+          </div>
+          <output aria-live="polite"><strong>93.50%</strong><span>准确率 · 13 条需核查</span></output>
+        </form>
+        <form id="purchase" class="tool" autocomplete="off">
+          <div>
+            <h3>采购核量</h3>
+            <p>这里只演示订单中的一行。按验收数量和单价试算金额，出现数量差异时，先核对收货记录与合同约定。</p>
+          </div>
+          <div class="fields">
+            <label>订购数量<input type="number" name="ordered" min="1" max="1000000" value="100" required></label>
+            <label>验收数量<input type="number" name="received" min="0" max="1000000" value="96" required></label>
+            <label>单价（元）<input type="number" name="price" min="0" max="1000000" step=".01" value="32.50" required></label>
+          </div>
+          <output aria-live="polite"><strong>¥3,120.00</strong><span>试算金额 · 少 4 件，待复核</span></output>
+        </form>
+      </section>
+      <footer><span>小五 · 墨</span><a href="https://github.com/KirinJin2046/ink-scrollytelling.skill" target="_blank" rel="noopener noreferrer">灵感参考 &nbsp; KirinJin2046 / ink-scrollytelling ↗</a><a href="#scroll">回到卷首 ↑</a></footer>
+    </div>
+  </main>
+  <script src="site.js"></script>
+  <script src="ink.js"></script>
+</body>
+</html>
